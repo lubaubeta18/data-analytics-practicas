@@ -14,7 +14,7 @@ ORDER BY mes;
 -- consulta 2 ranking de productos--
 SELECT TOP 5
 id_producto,
-SUM(cantidad) AS unidades_vendidads,
+SUM(cantidad) AS unidades_vendidas,
 SUM(cantidad*precio_unitario) AS total_generado
 FROM ventas
 GROUP BY id_producto
